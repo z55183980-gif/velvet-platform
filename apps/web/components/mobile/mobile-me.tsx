@@ -31,6 +31,8 @@ import { SafeImage } from "@/components/safe-image";
 import { useToast } from "@/components/toast";
 import { isDramaUnavailable } from "@/lib/drama-availability";
 import { useDocumentScrollLock } from "@/hooks/use-document-scroll-lock";
+import { buildZaiDramaUrl, CREATOR_STUDIO_COPY } from "@/lib/creator-studio-copy";
+import { normalizeInterfaceLanguage } from "@/lib/languages";
 
 export type MobileMeTab = "history" | "favorites" | "liked";
 
@@ -1126,8 +1128,28 @@ export function MobileMe(props: Props) {
                 >
                   <Clapperboard className="h-4 w-4 text-ink-muted" />
                   <span className="flex-1 text-body-sm text-ink">{t("account.creatorCenter")}</span>
+                  <span className="rounded-full bg-gold-soft px-2 py-0.5 text-[11px] font-semibold text-gold">
+                    {CREATOR_STUDIO_COPY[normalizeInterfaceLanguage(locale)].meCreatorBadge}
+                  </span>
                   <ChevronRight className="h-4 w-4 text-ink-subtle" />
                 </Link>
+
+                <a
+                  href={buildZaiDramaUrl("velvet_me_mobile", normalizeInterfaceLanguage(locale))}
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  className="flex items-center gap-3 border-t border-line px-4 py-3.5 hover:bg-surface-2"
+                  onClick={() => setSettingsOpen(false)}
+                >
+                  <Sparkles className="h-4 w-4 text-brand" />
+                  <span className="flex-1 text-body-sm text-ink">
+                    {CREATOR_STUDIO_COPY[normalizeInterfaceLanguage(locale)].meAiToolTitle}
+                  </span>
+                  <span className="rounded-full bg-brand-soft px-2 py-0.5 text-[11px] font-semibold text-brand">
+                    {CREATOR_STUDIO_COPY[normalizeInterfaceLanguage(locale)].meAiToolBadge}
+                  </span>
+                  <ChevronRight className="h-4 w-4 text-ink-subtle" />
+                </a>
 
                 {!isPwaStandalone() && (
                   <button
