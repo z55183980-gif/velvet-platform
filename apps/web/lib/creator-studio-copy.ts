@@ -151,7 +151,7 @@ export const CREATOR_STUDIO_COPY: Record<Locale, CreatorStudioCopy> = {
     promoTitle: "缺片源？用 ZaiDrama 无限制版直接产出成人向短剧",
     promoDesc:
       "告别常规 AI 工具的误杀拒单。解锁无限制图像生成、光影重绘与同主角跨场景视频模型，成片可直接上传 Velvet 赚取 70% 分成。",
-    promoHighlights: ["通常 20 分钟内出审核结果", "同角色跨场景稳定连拍", "支持 Web 与桌面端创作"],
+    promoHighlights: ["正常申请提交即刻开通", "同角色跨场景稳定连拍", "支持 Web 与桌面端创作"],
     promoCta: "申请 ZaiDrama 无限制权限",
     promoSubNote: "免费提交申请 · 审核通过邮件通知",
     promoSideTitle: "需要 AI 制作短剧素材？",
@@ -310,7 +310,7 @@ export const CREATOR_STUDIO_COPY: Record<Locale, CreatorStudioCopy> = {
     promoDesc:
       "Skip overzealous AI refusals. Unlock unrestricted image, relighting, and character-consistent video models — then upload straight to Velvet for 70% revenue share.",
     promoHighlights: [
-      "Usually reviewed within 20 mins",
+      "Instant activation for eligible accounts",
       "Same face across every scene",
       "Web, Windows & macOS apps",
     ],
@@ -472,7 +472,7 @@ export const CREATOR_STUDIO_COPY: Record<Locale, CreatorStudioCopy> = {
     promoDesc:
       "Évitez les blocages arbitraires. Débloquez l'image, le rééclairage et la vidéo cohérente, puis publiez sur Velvet avec 70 % de partage.",
     promoHighlights: [
-      "Validation habituelle sous 20 min",
+      "Activation immédiate",
       "Même visage sur chaque scène",
       "Web, Windows et macOS",
     ],
